@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "DayWise",
+    "slug": "daywise-offline-study",
+    "scheme": "daywise",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-notifications",
+        {
+          "defaultChannel": "study-reminders"
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.yaschilal.daywise",
+      "permissions": [
+        "VIBRATE",
+        "RECEIVE_BOOT_COMPLETED"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.yaschilal.daywise"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "532075cb-d49a-44c5-804a-1359e2a43adb"
+      }
+    }
+  }
+}
